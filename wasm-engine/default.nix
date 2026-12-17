@@ -6,7 +6,7 @@
         version = "0.1.0";
         src = ./.;
 
-        vendorHash = "sha256-P4mJq7FUXc9Lm95G3ZBK3Z65brxEgk29ieVfhczsMYU=";
+        vendorHash = "sha256-xDwp4F33LgNIfRV/gsi33v882iu5Vyq0T1hKYohCt90=";
 
         buildPhase = ''
           runHook preBuild
